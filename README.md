@@ -4,7 +4,7 @@
 
 **Vitto Anthony Mahardika · vittoanthony**
 
-📍 West Java, Indonesia · 🎓 Bina Nusantara University
+📍 DKI Jakarta, Indonesia · 🎓 Bina Nusantara University
 
 *somewhere between a student, an analyst, and a case competition grinder*
 
